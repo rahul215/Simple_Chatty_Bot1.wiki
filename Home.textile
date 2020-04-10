@@ -1,0 +1,3 @@
+Welcome to the Simple_Chatty_Bot1 wiki!
+
+This is a simple Chat Bot Project. This project is done by using the basics of Java. It helps me a lot in improving my basics of Java. Now, I feel a little more confindent. Thanks to Hyperskill for helping so much.
